@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="630" viewBox="0 0 600 630">
+  <rect width="600" height="630" fill="#e8edf0"/>
+  <circle cx="300" cy="300" r="190" fill="#b8cfd4"/>
+  <path d="M110 380c90-120 290-120 380 0v250H110z" fill="#7fadb5"/>
+  <circle cx="300" cy="250" r="75" fill="#fff2de"/>
+  <text x="300" y="515" text-anchor="middle" font-family="serif" font-size="34" fill="#4e6870">a beautiful day</text>
+</svg>
